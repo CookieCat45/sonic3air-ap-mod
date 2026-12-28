@@ -136,10 +136,6 @@ function void RenderCompass()
 		if (MonitorYPositions[i] != 0)
 		{
 			py = MonitorYPositions[i]
-			if (TrackedObjectIDs[i] != 282066947)
-			{
-				continue
-			}
 		}
 		else
 		{
