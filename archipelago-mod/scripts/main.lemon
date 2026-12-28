@@ -124,6 +124,13 @@ function void Standalone.onLevelStart()
 	DeathLinked = false
 }
 
+function void Standalone.onRestartAtCheckpoint()
+{
+	base.Standalone.onRestartAtCheckpoint()
+	HasDrowned = false
+	DeathLinked = false
+}
+
 function void LoadPersistent()
 {
 	string seedName = Archipelago.getSeedName()
