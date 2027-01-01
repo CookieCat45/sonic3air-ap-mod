@@ -16,7 +16,7 @@
 			{
 				"InternalName": "CheckCompass",
 				"DisplayName": "Show Check Compass",
-				"Category": "Gameplay",
+				"Category": "Compass",
 				"Variable": "option.ap.checkCompass",
 				"DefaultValue": "1",
 				"Options":
@@ -24,6 +24,18 @@
 					"0": "No",
 					"1": "Yes",
 					"2": "Arrow Only"
+				}
+			},
+			{
+				"InternalName": "CompassIgnoreExcluded",
+				"Display Name": "Compass Ignores Excluded Locations",
+				"Category": "Compass",
+				"Variable": "option.ap.compassIgnoreExcluded",
+				"DefaultValue": "1",
+				"Options":
+				{
+					"0": "No",
+					"1": "Yes"
 				}
 			},
 			{

@@ -68,6 +68,7 @@ constant u8 KnucklesStoryMode.EXCLUSIVE_TAILS = 4
 
 // Mod options
 global u8 option.ap.checkCompass
+global u8 option.ap.compassIgnoreExcluded
 global u8 option.ap.deathLink
 global u8 option.ap.monitorTest
 

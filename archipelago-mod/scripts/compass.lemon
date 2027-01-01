@@ -3,6 +3,9 @@ function bool IsLocationInLogic(u32 id)
 	if (!Archipelago.doesLocationExist(id) && !Archipelago.GetMonitorSanityMode())
 		return false
 	
+	if (option.ap.compassIgnoreExcluded && IsLocationExcluded(id))
+		return false
+	
 	JsonReader data = Archipelago.getSlotData()
 	data.enterRoot()
 	data.enterObject("LocationCharWhitelists")
@@ -28,6 +31,27 @@ function bool IsLocationInLogic(u32 id)
 	
 	data.enterRoot()
 	return true
+}
+
+function bool IsLocationExcluded(u32 id)
+{
+	bool found = false
+	JsonReader data = Archipelago.getSlotData()
+	data.enterRoot()
+	if (data.enterArray("excluded_locations"))
+	{
+		for (u16 i = 0; data.hasIndex(i); i++)
+		{
+			if (data.getInteger(i) == id)
+			{
+				found = true
+				break
+			}
+		}
+	}
+	
+	data.enterRoot()
+	return found
 }
 
 function void ResetTrackedObjectIDs()
