@@ -28,7 +28,7 @@
 			},
 			{
 				"InternalName": "CompassIgnoreExcluded",
-				"Display Name": "Compass Ignores Excluded Locations",
+				"DisplayName": "Ignore Excluded Locations",
 				"Category": "Compass",
 				"Variable": "option.ap.compassIgnoreExcluded",
 				"DefaultValue": "1",
