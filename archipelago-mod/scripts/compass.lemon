@@ -38,7 +38,7 @@ function bool IsLocationExcluded(u32 id)
 	bool found = false
 	JsonReader data = Archipelago.getSlotData()
 	data.enterRoot()
-	if (data.enterArray("excluded_locations"))
+	if (data.enterArray("exclude_locations"))
 	{
 		for (u16 i = 0; data.hasIndex(i); i++)
 		{
